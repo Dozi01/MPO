@@ -72,13 +72,12 @@ After creating your class, open the `src/tasks/__init__.py` file.
 ## 📜 Citation
 If you find this work useful, please cite our paper:
 ```
-@misc{choi2025mpo,
-      title={Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs}, 
-      author={Yumin Choi and Dongki Kim and Jinheon Baek and Sung Ju Hwang},
-      year={2025},
-      eprint={2510.09201},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2510.09201}, 
+@inproceedings{choi2026multimodal,
+  title={Multimodal prompt optimization: Why not leverage multiple modalities for mllms},
+  author={Choi, Yumin and Kim, Dongki and Baek, Jinheon and Hwang, Sung Ju},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={66235--66264},
+  year={2026}
 }
 ```
